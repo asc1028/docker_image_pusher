@@ -1,13 +1,7 @@
 #支持私库
 k8s.gcr.io/kube-state-metrics/kube-state-metrics:v2.0.0
-xhofe/alist:latest
 #支持指定架构
-yidadaa/chatgpt-next-web
 justsong/one-api:latest
 ubuntu:latest
-gpustack/gpustack:latest
-hiyouga/llamafactory:latest
-gpustack/gpustack:latest-cuda12.8
-quay.io/gpustack/gpustack:v2.1.0
 library/nginx:latest
 vllm/vllm-openai:qwen4
