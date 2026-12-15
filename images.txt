@@ -10,4 +10,4 @@ hiyouga/llamafactory:latest
 gpustack/gpustack:latest-cuda12.8
 quay.io/gpustack/gpustack:v2.1.0
 library/nginx:latest
-vllm-openai:qwen4
+vllm/vllm-openai:qwen4
